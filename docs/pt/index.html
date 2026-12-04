@@ -15,6 +15,7 @@
 <meta name="author" content="Alexandre Kohler">
 <meta name="theme-color" content="#FBF4E4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121132" media="(prefers-color-scheme: dark)">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),c=[],d,l,i;for(i=0;i<m.length;i++){c.push(m[i].content);var q=m[i].media||"";if(/dark/.test(q))d=m[i].content;else if(/light/.test(q))l=m[i].content}function s(){var t=r.getAttribute("data-theme");for(var j=0;j<m.length;j++)m[j].content=t==="dark"&&d?d:t==="light"&&l?l:c[j]}s();new MutationObserver(s).observe(r,{attributes:true,attributeFilter:["data-theme"]})})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="fontsketch">
 <meta property="og:locale" content="pt_BR">
@@ -159,7 +160,7 @@
     <div class="topbar-tools">
       <a class="icon-btn lang-btn" href="../" hreflang="en" lang="en" title="English"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span>EN</span></a>
       <a class="icon-btn" href="https://github.com/kwy404/fontsketch" rel="noopener" aria-label="fontsketch on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a>
-      <button type="button" class="icon-btn theme-btn" v-theme-toggle.cycle aria-label="Tema: sistema, claro ou escuro" title="Tema: sistema, claro ou escuro"><svg class="ic ti-system" aria-hidden="true"><use href="#i-system"/></svg><svg class="ic ti-light" aria-hidden="true"><use href="#i-sun"/></svg><svg class="ic ti-dark" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <button type="button" class="icon-btn theme-btn" v-theme-toggle aria-label="Alternar entre tema claro e escuro" title="Alternar entre tema claro e escuro"><svg class="ic ti-system" aria-hidden="true"><use href="#i-system"/></svg><svg class="ic ti-light" aria-hidden="true"><use href="#i-sun"/></svg><svg class="ic ti-dark" aria-hidden="true"><use href="#i-moon"/></svg></button>
       <button type="button" class="icon-btn nav-btn" aria-controls="topnav" :aria-expanded="open ? 'true' : 'false'" aria-expanded="false" @click="open = !open" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>

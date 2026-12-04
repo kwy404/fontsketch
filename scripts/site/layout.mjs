@@ -31,7 +31,7 @@ export const STR = {
     skip: 'Skip to content',
     nav: [['studio', 'Studio', '#studio'], ['story', 'How it works', '#story'], ['gallery', 'Gallery', 'gallery/'], ['guides', 'Guides', 'guides/']],
     editor: 'Open the editor',
-    theme: 'Theme: system, light or dark',
+    theme: 'Switch between light and dark theme',
     menu: 'Menu',
     langLabel: 'Português',
     langShort: 'PT',
@@ -49,7 +49,7 @@ export const STR = {
     skip: 'Pular para o conteúdo',
     nav: [['studio', 'Estúdio', '#studio'], ['story', 'Como funciona', '#story'], ['gallery', 'Galeria', 'gallery/'], ['guides', 'Guias', 'pt/guias/']],
     editor: 'Abrir o editor',
-    theme: 'Tema: sistema, claro ou escuro',
+    theme: 'Alternar entre tema claro e escuro',
     menu: 'Menu',
     langLabel: 'English',
     langShort: 'EN',
@@ -146,6 +146,7 @@ ${Object.entries(alts).map(([l, u]) => `<link rel="alternate" hreflang="${l}" hr
 <meta name="author" content="${AUTHOR.name}">
 <meta name="theme-color" content="#FBF4E4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121132" media="(prefers-color-scheme: dark)">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),c=[],d,l,i;for(i=0;i<m.length;i++){c.push(m[i].content);var q=m[i].media||"";if(/dark/.test(q))d=m[i].content;else if(/light/.test(q))l=m[i].content}function s(){var t=r.getAttribute("data-theme");for(var j=0;j<m.length;j++)m[j].content=t==="dark"&&d?d:t==="light"&&l?l:c[j]}s();new MutationObserver(s).observe(r,{attributes:true,attributeFilter:["data-theme"]})})();</script>
 <meta property="og:type" content="${o.ogType || 'website'}">
 <meta property="og:site_name" content="fontsketch">
 <meta property="og:locale" content="${o.lang === 'pt' ? 'pt_BR' : 'en_US'}">
@@ -185,7 +186,7 @@ ${SPRITE}
     <div class="topbar-tools">
       <a class="icon-btn lang-btn" href="${otherLang}" hreflang="${o.lang === 'pt' ? 'en' : 'pt-BR'}" lang="${o.lang === 'pt' ? 'en' : 'pt-BR'}" title="${s.langLabel}"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span>${s.langShort}</span></a>
       <a class="icon-btn" href="${REPO}" rel="noopener" aria-label="fontsketch on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a>
-      <button type="button" class="icon-btn theme-btn" v-theme-toggle.cycle aria-label="${s.theme}" title="${s.theme}"><svg class="ic ti-system" aria-hidden="true"><use href="#i-system"/></svg><svg class="ic ti-light" aria-hidden="true"><use href="#i-sun"/></svg><svg class="ic ti-dark" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <button type="button" class="icon-btn theme-btn" v-theme-toggle aria-label="${s.theme}" title="${s.theme}"><svg class="ic ti-system" aria-hidden="true"><use href="#i-system"/></svg><svg class="ic ti-light" aria-hidden="true"><use href="#i-sun"/></svg><svg class="ic ti-dark" aria-hidden="true"><use href="#i-moon"/></svg></button>
       <button type="button" class="icon-btn nav-btn" aria-controls="topnav" :aria-expanded="open ? 'true' : 'false'" aria-expanded="false" @click="open = !open" aria-label="${s.menu}"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>

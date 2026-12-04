@@ -113,7 +113,7 @@ button { font: inherit; }
 .appbar-end { margin-left: auto; display: flex; align-items: center; gap: 4px; }
 .pro-switch { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); cursor: pointer; }
 .theme-btn .ic { display: none; }
-.theme-btn[data-voodoo-theme-mode="system"] .ti-system, .theme-btn[data-voodoo-theme-mode="light"] .ti-light, .theme-btn[data-voodoo-theme-mode="dark"] .ti-dark, .theme-btn:not([data-voodoo-theme-mode]) .ti-system { display: block; }
+.theme-btn[data-voodoo-theme="light"] .ti-light, .theme-btn[data-voodoo-theme="dark"] .ti-dark, .theme-btn:not([data-voodoo-theme]) .ti-light { display: block; }
 .dl-split { display: inline-flex; margin-left: 6px; border-radius: 10px; box-shadow: 0 2px 0 rgb(0 0 0 / .08); }
 .dl-split .btn { --btn-bg: var(--vermilion); --btn-fg: #fff; background: var(--vermilion); color: #fff; border-color: transparent; }
 .dl-split .btn:hover { filter: brightness(1.06); }

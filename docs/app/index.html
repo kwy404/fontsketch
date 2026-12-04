@@ -11,6 +11,7 @@
 <meta name="author" content="Alexandre Kohler">
 <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16151b" media="(prefers-color-scheme: dark)">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),c=[],d,l,i;for(i=0;i<m.length;i++){c.push(m[i].content);var q=m[i].media||"";if(/dark/.test(q))d=m[i].content;else if(/light/.test(q))l=m[i].content}function s(){var t=r.getAttribute("data-theme");for(var j=0;j<m.length;j++)m[j].content=t==="dark"&&d?d:t==="light"&&l?l:c[j]}s();new MutationObserver(s).observe(r,{attributes:true,attributeFilter:["data-theme"]})})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="fontsketch">
 <meta property="og:title" content="fontsketch editor: draw your own font online">
@@ -128,7 +129,7 @@
     </label>
     <button type="button" class="ib hide-sm" @click="A.openStart()" aria-label="Projects and templates" title="Projects and templates"><svg class="ic"><use href="#i-folder"/></svg></button>
     <button type="button" class="ib hide-sm" @click="A.showShortcuts()" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)"><svg class="ic"><use href="#i-keyboard"/></svg></button>
-    <button type="button" class="ib theme-btn" v-theme-toggle.cycle aria-label="Switch theme" title="Theme: system, light or dark"><svg class="ic ti-system"><use href="#i-system"/></svg><svg class="ic ti-light"><use href="#i-sun"/></svg><svg class="ic ti-dark"><use href="#i-moon"/></svg></button>
+    <button type="button" class="ib theme-btn" v-theme-toggle aria-label="Switch theme" title="Switch between light and dark theme"><svg class="ic ti-system"><use href="#i-system"/></svg><svg class="ic ti-light"><use href="#i-sun"/></svg><svg class="ic ti-dark"><use href="#i-moon"/></svg></button>
     <div class="dl-split" data-tour="download">
       <button type="button" class="btn btn-primary dl-main" @click="A.quickDownload()" :disabled="S.exporting" title="Download your font (Ctrl E)">
         <svg class="ic"><use href="#i-download"/></svg><span>Download font</span>

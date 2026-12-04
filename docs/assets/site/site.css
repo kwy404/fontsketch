@@ -93,7 +93,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--ink); background:
 .icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: .25rem; min-width: 2.5rem; height: 2.5rem; padding: 0 .45rem; border-radius: 10px; border: 0; background: none; color: var(--ink-soft); cursor: pointer; text-decoration: none; font: 600 .78rem/1 var(--sans); }
 .icon-btn:hover { background: color-mix(in oklab, var(--rule) 50%, transparent); color: var(--ink); }
 .theme-btn .ic { display: none; }
-.theme-btn[data-voodoo-theme-mode="system"] .ti-system, .theme-btn[data-voodoo-theme-mode="light"] .ti-light, .theme-btn[data-voodoo-theme-mode="dark"] .ti-dark, .theme-btn:not([data-voodoo-theme-mode]) .ti-system { display: block; }
+.theme-btn[data-voodoo-theme="light"] .ti-light, .theme-btn[data-voodoo-theme="dark"] .ti-dark, .theme-btn:not([data-voodoo-theme]) .ti-light { display: block; }
 .nav-btn { display: none; }
 @media (max-width: 860px) {
   .nav-btn { display: inline-flex; }
